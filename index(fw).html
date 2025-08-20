@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food wagon</title>
+    <link rel="stylesheet" href="fstyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo"> 
+            <div class="design"> <img src= "Mask Group.png" alt="logo"> </div>
+            <div class="text"><img src="Frame 36.png" alt="frame"></div>
+        </div>
+        <div class="address">
+            <p>Deliver to: <i class="fa-solid fa-location-dot" id="map"></i> Current Location <b>Mohammadpur Bus Stand, Dhaka</b></p>
+        </div>
+        <div class="options">
+            <div class="search">  
+               <div class="search-icon"><i class="fa-solid fa-magnifying-glass" id="glass"></i></div>
+                <input placeholder="Search food" class="search-input" type="text">
+            </div>
+            <div class="login"> <i class="fa-solid fa-user" id="user"></i> Login</div>
+        </div>
+    </div>
+    <div class="herosection">
+        <div class="htext">
+            
+        <div class="maintext"> Are you starving?</div>
+        <div class="smalltext"> Within a few clicks, find meals that are accessible near you</div>
+        <div class="delivery">
+             <div class="d-div"> <i class="fa-solid fa-motorcycle"></i> Delivery</div>
+             <div class="p-div"><i class="fa-solid fa-bag-shopping"></i> Pickup</div>
+             <div class="herobottom">
+                  <div class="input">
+                   <i class="fa-solid fa-location-dot" id="locationicon"></i>
+                   <input type="text" id="intext" placeholder="Enter your address">
+                
+                   </div>
+                    <div class="findfood"><i class="fa-solid fa-magnifying-glass"></i> <p> Find food</p></div>
+             </div>
+           
+        </div>
+        </div>
+        <div class="himage"><img height="350px" width="450" src="Image.png" alt="img"></div>
+        </div>
+    <div class="productrow">
+    <div class="productitems">
+        <div class="productimg">
+            <img src="Food Photo (5).png" alt="img">
+        </div>
+        <div class="productcontent"> 
+            <h3>Grey's Vage</h3>
+            <div class="btnprice">
+                <span>6 Days Remaining</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="productitems">
+        <div class="productimg">
+            <img src="Food Photo (2).png" alt="img">
+        </div>
+        <div class="productcontent"> 
+            <h3>Grey's Vage</h3>
+            <div class="btnprice">
+                <span>6 Days Remaining</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="productitems">
+        <div class="productimg">
+            <img src="Food Photo (3).png" alt="img">
+        </div>
+        <div class="productcontent"> 
+            <h3>Grey's Vage</h3>
+            <div class="btnprice">
+                <span>7 Days Remaining</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="productitems">
+        <div class="productimg">
+            <img src="Food Photo (4).png" alt="img">
+        </div>
+        <div class="productcontent"> 
+            <h3>Grey's Vage</h3>
+            <div class="btnprice">
+                <span>8 Days Remaining</span>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <div class="work">
+        <div class="work-header">
+            <p> How does it work </p>
+        </div>
+        <div class="work-row">
+            <div class="work-row-item">
+                <div class="row-img"> <i class="fa-solid fa-location-dot" id="location"></i> </div>
+                <div class="row-item-name"> <p>Select location</p> </div>
+                <div class="row-item-description"> <p>Choose the location where your <br> &nbsp;&nbsp;&nbsp;&nbsp; food will be delivered.</p> </div>
+            </div>
+             <div class="work-row-item">
+                <div class="row-img"> <i class="fa-solid fa-bell" id="notification"></i> </div>
+                <div class="row-item-name"> <p>Choose Order</p> </div>
+                <div class="row-item-description"> <p>Check over hundreds of menus to <br> &nbsp;&nbsp;&nbsp;&nbsp; pick your favorite food</p> </div>
+            </div>
+             <div class="work-row-item">
+                <div class="row-img"> <i class="fa-solid fa-file-invoice-dollar" id="payment"></i> </div>
+                <div class="row-item-name"> <p> Pay advanced </p> </div>
+                <div class="row-item-description"> <p>It's quick, safe, and simple. Select <br>&nbsp;&nbsp;&nbsp;&nbsp; several methods of payment</p> </div>
+            </div>
+             <div class="work-row-item">
+                <div class="row-img"> <i class="fa-solid fa-burger" id="meal"></i> </div>
+                <div class="row-item-name"> <p>Enjoy meals</p> </div>
+                <div class="row-item-description"> <p>Food is made and delivered <br> &nbsp;&nbsp;  directly to your home.</p> </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="food-section">
+        <div class="food-section-header"> <p> Popular Items </p></div>
+        <div class="food-section-row">
+            <div class="slider"><i class="fa-solid fa-angle-left" id="slider-left"></i></i></div>
+                <div class="food-item">
+                    <div class="food-image" > <img src="Rectangle 336.png" alt="img" class="food"></div>
+                    <div class="food-description">
+                        <div class="food-name"> Cheese Burger</div>
+                       <div class="f-location"> <i class="fa-solid fa-location-dot"></i> Burger Arena</div>
+                       <div class="food-price"><p>$3.88</p></div>
+                      <div class="order-btn"><button>Order now</button></div>
+                    </div>
+                </div>
+                 <div class="food-item">
+                    <div class="food-image" > <img src="foodimage2.png" alt="img" class="food"></div>
+                    <div class="food-description">
+                        <div class="food-name"> toffe's cake</div>
+                       <div class="f-location"> <i class="fa-solid fa-location-dot"></i> Burger Arena</div>
+                       <div class="food-price"><p>$5.88</p></div>
+                      <div class="order-btn"><button>Order now</button></div>
+                    </div>
+                </div>
+                 <div class="food-item">
+                    <div class="food-image" > <img src="foodimage3.png" alt="img" class="food"></div>
+                    <div class="food-description">
+                        <div class="food-name"> Dan cake</div>
+                       <div class="f-location"> <i class="fa-solid fa-location-dot"></i> Burger Arena</div>
+                       <div class="food-price"><p>$4.55</p></div>
+                      <div class="order-btn"><button>Order now</button></div>
+                    </div>
+                </div>
+                 <div class="food-item">
+                    <div class="food-image" > <img src="foodimage4.png" alt="img" class="food"></div>
+                    <div class="food-description">
+                        <div class="food-name"> Crispy sandwich </div>
+                       <div class="f-location"> <i class="fa-solid fa-location-dot"></i> Burger Arena</div>
+                       <div class="food-price"><p>$3.88</p></div>
+                      <div class="order-btn"><button>Order now</button></div>
+                    </div>
+                </div>
+                 <div class="food-item">
+                    <div class="food-image" > <img src="foodimage5.png" alt="img" class="food"></div>
+                    <div class="food-description">
+                        <div class="food-name"> Thai soup</div>
+                       <div class="f-location"> <i class="fa-solid fa-location-dot"></i> Burger Arena</div>
+                       <div class="food-price"><p>$2.79</p></div>
+                      <div class="order-btn"><button>Order now</button></div>
+                    </div>
+                </div>
+                 <div class="slider"><i class="fa-solid fa-angle-right" id="slider-right"></i></i></div>
+        </div>
+
+    </div>
+
+    <div class="search-section">
+        <div class="search-section-header">
+            <p>Search by Food</p>
+            <div class="search-end">
+                 <div class="viewall"> <button>View all <i class="fa-solid fa-angle-right"></i></i></button></div>
+            <div class="slider">
+                 <div class="slider"><i class="fa-solid fa-angle-left" id="slider-left"></i></i></div>
+                 <div class="slider"><i class="fa-solid fa-angle-right" id="slider-right"></i></i></div>
+            </div>
+            </div>
+           
+        </div>
+        <div class="searchbyfood">
+            <div class="foodsearch">
+                <div class="img-to-search"><img src="searchimage1.png" alt="simg"></div>
+                <div class="searched-food-name">Pizza</div>
+            </div>
+             <div class="foodsearch">
+                <div class="img-to-search"><img src="searchimage2.png" alt="simg"></div>
+                <div class="searched-food-name">Burger</div>
+            </div>
+             <div class="foodsearch">
+                <div class="img-to-search"><img src="searchimage3.png" alt="simg"></div>
+                <div class="searched-food-name">Noodles</div>
+            </div>
+             <div class="foodsearch">
+                <div class="img-to-search"><img src="searchimage4.png" alt="simg"></div>
+                <div class="searched-food-name">Sub sandwich</div>
+            </div>
+             <div class="foodsearch">
+                <div class="img-to-search"><img src="searchimage5.png" alt="simg"></div>
+                <div class="searched-food-name">chowmein</div>
+            </div>
+             <div class="foodsearch">
+                <div class="img-to-search"><img src="searchimage6.png" alt="simg"></div>
+                <div class="searched-food-name">steak</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="deals">
+        <div class="dealcard">
+            <div class="dealright">
+                <div class="dealtext">
+                    <div class="dheading"> <p id="p1"> Best deals <span id="span">Crispy</span></p> <p id="p2"> sandwiches</p></div>
+                     <p id="smalltext">Enjoy the large size of sandwiches. Complete perfect slice of sandwiches.</p>
+                 </div>
+               <div class="btn"> <button>proceed to order <i class="fa-solid fa-angle-right"></i></button></div> 
+            </div>
+            
+            <div class="dealimg"> <img src="deal1.png" alt="deal"></div>
+        </div>
+         <div class="dealcard">
+             <div class="dealimg"> <img src="dealimg3.png" alt="deal" id="dealimg2"></div>
+            <div class="dealright">
+                <div class="dealtext">
+                    <div class="dheading"> <p id="p1"> Wanna eat hot & </p> <p id="p2"><span id="spicy">spicy</span>  Pizza?</p></div>
+                     <p id="smalltext">Enjoy the large size of sandwiches. Complete perfect slice of sandwiches.</p>
+                 </div>
+               <div class="btn"> <button>proceed to order <i class="fa-solid fa-angle-right"></i></button></div> 
+            </div>
+            
+           
+        </div>
+         <div class="dealcard">
+            <div class="dealright">
+                <div class="dealtext">
+                    <div class="dheading"> <p id="p1"> Celebrate parties with </p> <p id="p2"> fried Chicken</p></div>
+                     <p id="smalltext">Get the best fried chicken smeared with a lip smacking lemon chili flavor. Check out 
+best deals for fried chicken.</p>
+                 </div>
+               <div class="btn"> <button>proceed to order <i class="fa-solid fa-angle-right"></i></button></div> 
+            </div>
+            
+            <div class="dealimg"> <img src="dealimg2.png" alt="deal"></div>
+        </div>
+    </div>
+
+    <div class="footerimg"> 
+        <div class="foottext">
+            <p>Are you ready to order with <br> the best deals?</p>
+            <div class="footimg-btn">
+            </div> <button>Proceed to order <i class="fa-solid fa-angle-right"></i></button>
+        </div>
+        
+    </div>
+
+    <footer>
+        <div class="cities">
+            <div class="cities-heading"> <p>Our top cities</p> </div>
+           
+                 <div class="columns">
+                <div class="column"> 
+                <p>Los Angeles</p>
+                <p>New York city</p>
+                <p>Miami</p>
+                <p>San Francisco</p>
+                <p>Washington DC</p>
+            </div>
+            <div class="column">
+                <p>Denver</p>
+                <p>Nashville</p>
+                <p>Long Beach</p>
+                <p>Charlotte</p>
+                <p>Portland</p>
+            </div>
+            <div class="column">
+                <p>East Bay</p>
+                <p>Atlanta</p>
+                <p>Seattle</p>
+                <p>San Diego</p>
+                <p> OranggCountry</p>
+            </div>
+            <div class="column">
+              <p>New Orleans </p>
+                <p>Oklahoma City</p>
+                <p>Sacramento</p>
+                <p>Albuquerque</p>
+                <p>Las Vegas</p>
+            </div>
+            <div class="column">
+                <p>New Mexico</p>
+                <p>Phoenix</p>
+                <p>Columbus</p>
+                <p>Chicago</p>
+                <p>valentino</p>
+            </div>
+                 </div>
+
+              <div class="aboutus">
+                   <div class="about-column-container">
+                     <div class="about-column">
+                         <p class="About-us-heading"> Company</p>
+                        <p>aboutus</p>
+                         <p>Teams</p>
+                         <p>Career</p>
+                     <p>Blog</p>
+                     </div>
+                     <div class="about-column">
+                        <p class="About-us-heading"> Contact</p>
+                        <p>Help and support</p>
+                        <p>Partner with us</p>
+                        <p>Ride with us</p>
+                     </div>
+                  <div class="about-column">
+                     <p class="About-us-heading"> Legal </p>
+                 <p>Terms and conditions</p>
+                    <p>Refund and cancellation</p>
+                 <p>Privacy policy</p>
+                 <p>cookie policy</p>
+                      </div>
+                      </div>
+            
+                     <div class="marketpages">
+                   <p>Follow us</p>
+                  <p><i class="fa-brands fa-instagram"></i> <i class="fa-brands fa-facebook"></i> <i class="fa-brands fa-twitter"></i> </p>
+                  <p>Recieve exclusive offers in your mailbox</p>
+                   <div class="marketing">
+                     <div class="input-aboutus">
+                   <i class="fa-solid fa-envelope"></i>
+                   <input type="text" placeholder="Enter your mail">
+                    </div>
+                   <div class="subscribebutton"><button class="subscribe"> Subscribe </button></div>
+                   </div>
+                  
+             </div>
+          </div> 
+          <div class="end-footer">
+           <div class="end-footer-left">All rights revieved @ your company 2021</div>
+           <div class="end-footer-right"> Made with heart by Theme wagon</div>
+          </div> 
+        </div>
+        
+    </footer>
+</body>
+</html>
